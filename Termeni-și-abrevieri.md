@@ -1,4 +1,5 @@
 Caz – o înregistrare a unei cereri, documentelor anexate cu atribuirea unui număr unic 
+
 Solicitant – persoana fizica/juridică care depune cererea pentru un act permisiv 
 Specialist – reprezentantul autorității emitente care examinează cererea și documentele însoțitoare, verifică  respectarea condițiilor, semnează actul permisiv 
 Recepționar – angajat care lucrează la ghișeu și este împuternicit de a primi și de a înregistra corespunzător cererea Solicitantului 
